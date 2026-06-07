@@ -1,0 +1,12 @@
+venv/
+Lib/
+Include/
+Scripts/
+pyvenv.cfg
+
+__pycache__/
+*.pyc
+
+.pytest_cache/
+.idea/
+db.sqlite3
